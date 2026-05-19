@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% block title %}Nutrition & Diet{% endblock %}
+
+{% block content %}
+<div class="hero" style="padding: 4rem 5% 2rem;">
+    <h1>Nutrition & Diet Tips</h1>
+    <p>Fuel your body right. Choose a goal to see tailored meal suggestions.</p>
+</div>
+
+<!-- Goal Selector -->
+<div class="nutrition-goals">
+    <button class="nutrition-goal-btn active" onclick="showDiet('weightloss', this)">
+        <i class="fas fa-fire"></i> Weight Loss
+    </button>
+    <button class="nutrition-goal-btn" onclick="showDiet('musclegain', this)">
+        <i class="fas fa-dumbbell"></i> Muscle Gain
+    </button>
+    <button class="nutrition-goal-btn" onclick="showDiet('general', this)">
+        <i class="fas fa-heartbeat"></i> General Fitness
+    </button>
+</div>
+
+<!-- Diet Plans -->
+<div class="diet-plan" id="diet-weightloss">
+    <div class="macro-bar-container">
+        <h3 style="margin-bottom:1rem;">Daily Macros Target</h3>
+        <div class="macro-row"><span>Protein</span><div class="macro-bar"><div class="macro-fill protein" style="width:40%">40%</div></div></div>
+        <div class="macro-row"><span>Carbs</span><div class="macro-bar"><div class="macro-fill carbs" style="width:30%">30%</div></div></div>
+        <div class="macro-row"><span>Fats</span><div class="macro-bar"><div class="macro-fill fats" style="width:30%">30%</div></div></div>
+    </div>
+    <div class="meal-grid">
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-sun"></i></div><h3>Breakfast</h3><ul><li>Oatmeal with berries</li><li>Boiled eggs (2)</li><li>Green tea</li></ul></div>
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-cloud-sun"></i></div><h3>Lunch</h3><ul><li>Grilled chicken salad</li><li>Brown rice (small)</li><li>Lemon water</li></ul></div>
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-moon"></i></div><h3>Dinner</h3><ul><li>Baked fish with veggies</li><li>Quinoa</li><li>Herbal tea</li></ul></div>
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-apple-whole"></i></div><h3>Snacks</h3><ul><li>Greek yogurt</li><li>Mixed nuts (handful)</li><li>Cucumber slices</li></ul></div>
+    </div>
+</div>
+
+<div class="diet-plan" id="diet-musclegain" style="display:none;">
+    <div class="macro-bar-container">
+        <h3 style="margin-bottom:1rem;">Daily Macros Target</h3>
+        <div class="macro-row"><span>Protein</span><div class="macro-bar"><div class="macro-fill protein" style="width:45%">45%</div></div></div>
+        <div class="macro-row"><span>Carbs</span><div class="macro-bar"><div class="macro-fill carbs" style="width:35%">35%</div></div></div>
+        <div class="macro-row"><span>Fats</span><div class="macro-bar"><div class="macro-fill fats" style="width:20%">20%</div></div></div>
+    </div>
+    <div class="meal-grid">
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-sun"></i></div><h3>Breakfast</h3><ul><li>Egg whites (4) + whole egg</li><li>Whole wheat toast</li><li>Banana shake</li></ul></div>
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-cloud-sun"></i></div><h3>Lunch</h3><ul><li>Chicken breast (200g)</li><li>Brown rice + lentils</li><li>Mixed vegetables</li></ul></div>
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-moon"></i></div><h3>Dinner</h3><ul><li>Paneer / Tofu stir-fry</li><li>Sweet potato</li><li>Milk with turmeric</li></ul></div>
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-apple-whole"></i></div><h3>Snacks</h3><ul><li>Protein shake</li><li>Peanut butter toast</li><li>Boiled eggs (2)</li></ul></div>
+    </div>
+</div>
+
+<div class="diet-plan" id="diet-general" style="display:none;">
+    <div class="macro-bar-container">
+        <h3 style="margin-bottom:1rem;">Daily Macros Target</h3>
+        <div class="macro-row"><span>Protein</span><div class="macro-bar"><div class="macro-fill protein" style="width:30%">30%</div></div></div>
+        <div class="macro-row"><span>Carbs</span><div class="macro-bar"><div class="macro-fill carbs" style="width:40%">40%</div></div></div>
+        <div class="macro-row"><span>Fats</span><div class="macro-bar"><div class="macro-fill fats" style="width:30%">30%</div></div></div>
+    </div>
+    <div class="meal-grid">
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-sun"></i></div><h3>Breakfast</h3><ul><li>Muesli with milk</li><li>Fresh fruit</li><li>Herbal tea</li></ul></div>
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-cloud-sun"></i></div><h3>Lunch</h3><ul><li>Mixed grain roti</li><li>Dal + sabzi</li><li>Buttermilk</li></ul></div>
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-moon"></i></div><h3>Dinner</h3><ul><li>Vegetable soup</li><li>Grilled fish / paneer</li><li>Salad</li></ul></div>
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-apple-whole"></i></div><h3>Snacks</h3><ul><li>Trail mix</li><li>Fruit smoothie</li><li>Sprouts chaat</li></ul></div>
+    </div>
+</div>
+
+<!-- Hydration Section -->
+<div class="hydration-section">
+    <div class="hydration-card">
+        <i class="fas fa-glass-water" style="font-size:3rem; color:var(--secondary); margin-bottom:1rem;"></i>
+        <h2>Stay Hydrated</h2>
+        <p>Drink at least <strong>8 glasses (2 liters)</strong> of water daily. Hydration boosts metabolism, improves energy, and aids recovery.</p>
+        <div class="water-tracker">
+            <div class="water-glass" onclick="toggleGlass(this)"><i class="fas fa-glass-water"></i></div>
+            <div class="water-glass" onclick="toggleGlass(this)"><i class="fas fa-glass-water"></i></div>
+            <div class="water-glass" onclick="toggleGlass(this)"><i class="fas fa-glass-water"></i></div>
+            <div class="water-glass" onclick="toggleGlass(this)"><i class="fas fa-glass-water"></i></div>
+            <div class="water-glass" onclick="toggleGlass(this)"><i class="fas fa-glass-water"></i></div>
+            <div class="water-glass" onclick="toggleGlass(this)"><i class="fas fa-glass-water"></i></div>
+            <div class="water-glass" onclick="toggleGlass(this)"><i class="fas fa-glass-water"></i></div>
+            <div class="water-glass" onclick="toggleGlass(this)"><i class="fas fa-glass-water"></i></div>
+        </div>
+        <p id="water-count" style="margin-top:0.5rem; color:var(--text-muted);">0 / 8 glasses</p>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% block title %}BMI Calculator{% endblock %}
+
+{% block content %}
+<div class="hero" style="padding: 4rem 5% 2rem;">
+    <h1>BMI Calculator</h1>
+    <p>Check your Body Mass Index and get personalized health insights.</p>
+</div>
+
+<div class="bmi-container">
+    <div class="bmi-form-card">
+        <h3><i class="fas fa-calculator"></i> Calculate Your BMI</h3>
+        <div class="bmi-input-group">
+            <label for="bmi-height">Height (cm)</label>
+            <div class="input-wrapper">
+                <i class="fas fa-ruler-vertical"></i>
+                <input type="number" id="bmi-height" placeholder="e.g. 170" min="50" max="300">
+            </div>
+        </div>
+        <div class="bmi-input-group">
+            <label for="bmi-weight">Weight (kg)</label>
+            <div class="input-wrapper">
+                <i class="fas fa-weight-scale"></i>
+                <input type="number" id="bmi-weight" placeholder="e.g. 70" min="10" max="500">
+            </div>
+        </div>
+        <button class="btn btn-primary" style="width:100%; margin-top:1rem;" onclick="calculateBMI()">
+            <i class="fas fa-calculator"></i> Calculate BMI
+        </button>
+    </div>
+
+    <div class="bmi-result-card" id="bmi-result" style="display:none;">
+        <div class="bmi-value-display">
+            <div class="bmi-number" id="bmi-number">0.0</div>
+            <div class="bmi-category" id="bmi-category">—</div>
+        </div>
+        <div class="bmi-meter">
+            <div class="bmi-meter-fill" id="bmi-meter-fill"></div>
+        </div>
+        <div class="bmi-meter-labels">
+            <span>Underweight</span><span>Normal</span><span>Overweight</span><span>Obese</span>
+        </div>
+        <div class="bmi-tips" id="bmi-tips"></div>
+    </div>
+</div>
+
+<div class="bmi-info-section">
+    <h2>Understanding BMI</h2>
+    <div class="bmi-info-grid">
+        <div class="bmi-info-card" style="border-left: 4px solid #38bdf8;">
+            <div class="bmi-range">Below 18.5</div>
+            <h3>Underweight</h3>
+            <p>May indicate nutritional deficiency. Focus on calorie-dense, nutrient-rich foods.</p>
+        </div>
+        <div class="bmi-info-card" style="border-left: 4px solid #4ade80;">
+            <div class="bmi-range">18.5 — 24.9</div>
+            <h3>Normal Weight</h3>
+            <p>Healthy range! Maintain with balanced diet and regular exercise.</p>
+        </div>
+        <div class="bmi-info-card" style="border-left: 4px solid #fbbf24;">
+            <div class="bmi-range">25.0 — 29.9</div>
+            <h3>Overweight</h3>
+            <p>Slightly above healthy range. Consider increasing activity and adjusting diet.</p>
+        </div>
+        <div class="bmi-info-card" style="border-left: 4px solid #f43f5e;">
+            <div class="bmi-range">30.0 & Above</div>
+            <h3>Obese</h3>
+            <p>Higher health risk. Consult a professional and start with gentle exercises.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,144 @@
+{% extends "base.html" %}
+{% block title %}Workout Plans{% endblock %}
+
+{% block content %}
+<div class="hero" style="padding: 4rem 5% 2rem;">
+    <h1>Workout Plans</h1>
+    <p>Structured 7-day routines to match your fitness goals.</p>
+</div>
+
+<!-- Difficulty Selector -->
+<div class="plan-filters">
+    <button class="plan-filter-btn active" onclick="filterPlans('beginner', this)">
+        <i class="fas fa-seedling"></i> Beginner
+    </button>
+    <button class="plan-filter-btn" onclick="filterPlans('intermediate', this)">
+        <i class="fas fa-fire"></i> Intermediate
+    </button>
+    <button class="plan-filter-btn" onclick="filterPlans('advanced', this)">
+        <i class="fas fa-bolt"></i> Advanced
+    </button>
+</div>
+
+<!-- Plans Container -->
+<div class="plans-grid" id="plans-container">
+    <!-- Weight Loss Plan -->
+    <div class="plan-card" data-level="beginner">
+        <div class="plan-header">
+            <div class="plan-badge beginner-badge">Beginner</div>
+            <i class="fas fa-fire" style="font-size:2rem; color:var(--accent);"></i>
+        </div>
+        <h3>Weight Loss — Week 1</h3>
+        <p style="color:var(--text-muted); margin-bottom:1.5rem;">Ease into fat burning with low-impact cardio.</p>
+        <div class="plan-days">
+            <div class="plan-day"><span class="day-label">Mon</span><span>Jumping Jacks + High Knees</span><span class="day-dur">15 min</span></div>
+            <div class="plan-day"><span class="day-label">Tue</span><span>Burpees + Mountain Climbers</span><span class="day-dur">12 min</span></div>
+            <div class="plan-day"><span class="day-label">Wed</span><span>Rest Day 🧘</span><span class="day-dur">—</span></div>
+            <div class="plan-day"><span class="day-label">Thu</span><span>Flutter Kicks + Bicycle Crunches</span><span class="day-dur">15 min</span></div>
+            <div class="plan-day"><span class="day-label">Fri</span><span>Shadow Boxing + Side Hops</span><span class="day-dur">15 min</span></div>
+            <div class="plan-day"><span class="day-label">Sat</span><span>Jump Squats + Skater Jumps</span><span class="day-dur">12 min</span></div>
+            <div class="plan-day"><span class="day-label">Sun</span><span>Rest Day 🧘</span><span class="day-dur">—</span></div>
+        </div>
+        <a href="/workouts?goal=Weight Loss" class="btn btn-primary" style="width:100%; margin-top:1.5rem; text-align:center;">Start This Plan</a>
+    </div>
+
+    <!-- Muscle Gain Plan -->
+    <div class="plan-card" data-level="beginner">
+        <div class="plan-header">
+            <div class="plan-badge beginner-badge">Beginner</div>
+            <i class="fas fa-dumbbell" style="font-size:2rem; color:var(--primary);"></i>
+        </div>
+        <h3>Muscle Gain — Week 1</h3>
+        <p style="color:var(--text-muted); margin-bottom:1.5rem;">Foundation strength with bodyweight exercises.</p>
+        <div class="plan-days">
+            <div class="plan-day"><span class="day-label">Mon</span><span>Push-ups + Plank</span><span class="day-dur">15 min</span></div>
+            <div class="plan-day"><span class="day-label">Tue</span><span>Squats + Lunges</span><span class="day-dur">15 min</span></div>
+            <div class="plan-day"><span class="day-label">Wed</span><span>Rest Day 🧘</span><span class="day-dur">—</span></div>
+            <div class="plan-day"><span class="day-label">Thu</span><span>Diamond Push-ups + Bench Dips</span><span class="day-dur">12 min</span></div>
+            <div class="plan-day"><span class="day-label">Fri</span><span>Wall Sit + Glute Bridges</span><span class="day-dur">15 min</span></div>
+            <div class="plan-day"><span class="day-label">Sat</span><span>Superman + Bird Dog</span><span class="day-dur">12 min</span></div>
+            <div class="plan-day"><span class="day-label">Sun</span><span>Rest Day 🧘</span><span class="day-dur">—</span></div>
+        </div>
+        <a href="/workouts?goal=Muscle Gain" class="btn btn-primary" style="width:100%; margin-top:1.5rem; text-align:center;">Start This Plan</a>
+    </div>
+
+    <!-- General Fitness Plan -->
+    <div class="plan-card" data-level="beginner">
+        <div class="plan-header">
+            <div class="plan-badge beginner-badge">Beginner</div>
+            <i class="fas fa-heartbeat" style="font-size:2rem; color:var(--secondary);"></i>
+        </div>
+        <h3>General Fitness — Week 1</h3>
+        <p style="color:var(--text-muted); margin-bottom:1.5rem;">Balance and flexibility for everyday wellness.</p>
+        <div class="plan-days">
+            <div class="plan-day"><span class="day-label">Mon</span><span>Cat-Cow + Bridge</span><span class="day-dur">15 min</span></div>
+            <div class="plan-day"><span class="day-label">Tue</span><span>Arm Circles + Torso Twists</span><span class="day-dur">12 min</span></div>
+            <div class="plan-day"><span class="day-label">Wed</span><span>Rest Day 🧘</span><span class="day-dur">—</span></div>
+            <div class="plan-day"><span class="day-label">Thu</span><span>Toe Touches + Hip Circles</span><span class="day-dur">15 min</span></div>
+            <div class="plan-day"><span class="day-label">Fri</span><span>Wall Push-ups + Marches</span><span class="day-dur">15 min</span></div>
+            <div class="plan-day"><span class="day-label">Sat</span><span>Butterfly + Cobra Stretch</span><span class="day-dur">12 min</span></div>
+            <div class="plan-day"><span class="day-label">Sun</span><span>Rest Day 🧘</span><span class="day-dur">—</span></div>
+        </div>
+        <a href="/workouts?goal=General Fitness" class="btn btn-primary" style="width:100%; margin-top:1.5rem; text-align:center;">Start This Plan</a>
+    </div>
+
+    <!-- Intermediate Plans -->
+    <div class="plan-card" data-level="intermediate" style="display:none;">
+        <div class="plan-header">
+            <div class="plan-badge inter-badge">Intermediate</div>
+            <i class="fas fa-fire" style="font-size:2rem; color:var(--accent);"></i>
+        </div>
+        <h3>Fat Burner — Intense</h3>
+        <p style="color:var(--text-muted); margin-bottom:1.5rem;">Higher intensity with compound movements.</p>
+        <div class="plan-days">
+            <div class="plan-day"><span class="day-label">Mon</span><span>Burpees + Tuck Jumps + High Knees</span><span class="day-dur">20 min</span></div>
+            <div class="plan-day"><span class="day-label">Tue</span><span>Mountain Climbers + Plank Jacks</span><span class="day-dur">18 min</span></div>
+            <div class="plan-day"><span class="day-label">Wed</span><span>Active Recovery: Yoga</span><span class="day-dur">15 min</span></div>
+            <div class="plan-day"><span class="day-label">Thu</span><span>Russian Twists + Flutter Kicks + Leg Raises</span><span class="day-dur">20 min</span></div>
+            <div class="plan-day"><span class="day-label">Fri</span><span>Shadow Boxing + Power Skips</span><span class="day-dur">20 min</span></div>
+            <div class="plan-day"><span class="day-label">Sat</span><span>Full Body Circuit</span><span class="day-dur">25 min</span></div>
+            <div class="plan-day"><span class="day-label">Sun</span><span>Rest Day 🧘</span><span class="day-dur">—</span></div>
+        </div>
+        <a href="/workouts?goal=Weight Loss" class="btn btn-primary" style="width:100%; margin-top:1.5rem; text-align:center;">Start This Plan</a>
+    </div>
+
+    <div class="plan-card" data-level="intermediate" style="display:none;">
+        <div class="plan-header">
+            <div class="plan-badge inter-badge">Intermediate</div>
+            <i class="fas fa-dumbbell" style="font-size:2rem; color:var(--primary);"></i>
+        </div>
+        <h3>Strength Builder</h3>
+        <p style="color:var(--text-muted); margin-bottom:1.5rem;">Progressive overload with bodyweight mastery.</p>
+        <div class="plan-days">
+            <div class="plan-day"><span class="day-label">Mon</span><span>Decline Push-ups + Pike Push-ups</span><span class="day-dur">20 min</span></div>
+            <div class="plan-day"><span class="day-label">Tue</span><span>Bulgarian Splits + Walking Lunges</span><span class="day-dur">20 min</span></div>
+            <div class="plan-day"><span class="day-label">Wed</span><span>Active Recovery: Stretching</span><span class="day-dur">15 min</span></div>
+            <div class="plan-day"><span class="day-label">Thu</span><span>Archer Push-ups + Bench Dips</span><span class="day-dur">18 min</span></div>
+            <div class="plan-day"><span class="day-label">Fri</span><span>Side Planks + Hollow Body Hold</span><span class="day-dur">18 min</span></div>
+            <div class="plan-day"><span class="day-label">Sat</span><span>Full Body Strength</span><span class="day-dur">25 min</span></div>
+            <div class="plan-day"><span class="day-label">Sun</span><span>Rest Day 🧘</span><span class="day-dur">—</span></div>
+        </div>
+        <a href="/workouts?goal=Muscle Gain" class="btn btn-primary" style="width:100%; margin-top:1.5rem; text-align:center;">Start This Plan</a>
+    </div>
+
+    <!-- Advanced Plan -->
+    <div class="plan-card" data-level="advanced" style="display:none;">
+        <div class="plan-header">
+            <div class="plan-badge adv-badge">Advanced</div>
+            <i class="fas fa-bolt" style="font-size:2rem; color:#fbbf24;"></i>
+        </div>
+        <h3>Beast Mode — Full Body</h3>
+        <p style="color:var(--text-muted); margin-bottom:1.5rem;">Maximum intensity. 6-day split for serious athletes.</p>
+        <div class="plan-days">
+            <div class="plan-day"><span class="day-label">Mon</span><span>Upper Push: All Push-up Variants</span><span class="day-dur">30 min</span></div>
+            <div class="plan-day"><span class="day-label">Tue</span><span>Lower: Squats + Lunges + Calf Raises</span><span class="day-dur">30 min</span></div>
+            <div class="plan-day"><span class="day-label">Wed</span><span>Core: Planks + Crunches + Leg Raises</span><span class="day-dur">25 min</span></div>
+            <div class="plan-day"><span class="day-label">Thu</span><span>HIIT: Burpees + Tuck Jumps + Fast Feet</span><span class="day-dur">25 min</span></div>
+            <div class="plan-day"><span class="day-label">Fri</span><span>Full Body Circuit</span><span class="day-dur">35 min</span></div>
+            <div class="plan-day"><span class="day-label">Sat</span><span>Active Recovery: Yoga + Stretching</span><span class="day-dur">20 min</span></div>
+            <div class="plan-day"><span class="day-label">Sun</span><span>Rest Day 🧘</span><span class="day-dur">—</span></div>
+        </div>
+        <a href="/workouts?goal=Muscle Gain" class="btn btn-primary" style="width:100%; margin-top:1.5rem; text-align:center;">Start This Plan</a>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% block title %}Progress{% endblock %}
+
+{% block content %}
+<div class="hero" style="padding: 4rem 5% 2rem;">
+    <h1>Your Progress</h1>
+    <p>Consistency is the key to success. Keep going!</p>
+</div>
+
+<!-- Stats Summary Cards -->
+<div class="progress-stats" id="progress-stats">
+    <div class="progress-stat-card">
+        <i class="fas fa-trophy"></i>
+        <div class="progress-stat-value" id="p-total">0</div>
+        <div class="progress-stat-label">Total Workouts</div>
+    </div>
+    <div class="progress-stat-card">
+        <i class="fas fa-fire-flame-curved"></i>
+        <div class="progress-stat-value" id="p-streak">0</div>
+        <div class="progress-stat-label">Day Streak</div>
+    </div>
+    <div class="progress-stat-card">
+        <i class="fas fa-clock"></i>
+        <div class="progress-stat-value" id="p-time">0<span style="font-size:0.9rem;"> min</span></div>
+        <div class="progress-stat-label">Total Time</div>
+    </div>
+    <div class="progress-stat-card">
+        <i class="fas fa-star"></i>
+        <div class="progress-stat-value" id="p-fav">—</div>
+        <div class="progress-stat-label">Top Category</div>
+    </div>
+</div>
+
+<!-- Weekly Chart -->
+<div class="chart-section">
+    <h2 style="text-align:center; margin-bottom: 1.5rem; font-size: 1.5rem;">This Week's Activity</h2>
+    <div class="weekly-chart" id="weekly-chart">
+        <!-- Bars will be injected by JS -->
+    </div>
+</div>
+
+<!-- Category Breakdown -->
+<div class="category-breakdown" id="category-breakdown">
+    <h2 style="text-align:center; margin-bottom: 1.5rem; font-size: 1.5rem;">Category Breakdown</h2>
+    <div class="breakdown-bars" id="breakdown-bars">
+        <!-- Breakdown bars injected by JS -->
+    </div>
+</div>
+
+<!-- History List -->
+<div class="history-section">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+        <h2 style="font-size: 1.5rem;">Workout History</h2>
+        <button class="btn btn-danger" id="clear-history-btn" onclick="clearHistory()" style="display:none;">
+            <i class="fas fa-trash"></i> Clear All
+        </button>
+    </div>
+    <div class="history-list" id="history-container">
+        <p style="text-align: center; color: var(--text-muted);">Loading your history...</p>
+    </div>
+</div>
+
+{% endblock %}

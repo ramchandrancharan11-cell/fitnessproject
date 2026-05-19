@@ -1,0 +1,103 @@
+{% extends "base.html" %}
+{% block title %}Contact Us{% endblock %}
+
+{% block content %}
+<div class="hero" style="padding: 4rem 5% 2rem;">
+    <h1>Contact Us</h1>
+    <p>Have a question or feedback? We'd love to hear from you.</p>
+</div>
+
+<div class="contact-container">
+    <!-- Contact Form -->
+    <div class="contact-form-card">
+        <h3><i class="fas fa-paper-plane"></i> Send a Message</h3>
+        <form id="contact-form" onsubmit="submitContact(event)">
+            <div class="form-group">
+                <label for="contact-name">Full Name</label>
+                <div class="input-wrapper">
+                    <i class="fas fa-user"></i>
+                    <input type="text" id="contact-name" placeholder="Your name" required>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <div class="input-wrapper">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" id="contact-email" placeholder="your@email.com" required>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="contact-subject">Subject</label>
+                <div class="input-wrapper">
+                    <i class="fas fa-tag"></i>
+                    <input type="text" id="contact-subject" placeholder="What's this about?" required>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" rows="5" placeholder="Write your message here..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;" id="contact-submit-btn">
+                <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+            <div id="contact-status" class="contact-status"></div>
+        </form>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="contact-info-card">
+        <h3>Get in Touch</h3>
+        <div class="contact-info-item">
+            <i class="fas fa-envelope"></i>
+            <div><strong>Email</strong><p>support@fitnesspro.com</p></div>
+        </div>
+        <div class="contact-info-item">
+            <i class="fas fa-phone"></i>
+            <div><strong>Phone</strong><p>+1 (555) 000-1111</p></div>
+        </div>
+        <div class="contact-info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div><strong>Location</strong><p>New Delhi, India</p></div>
+        </div>
+        <div class="contact-info-item">
+            <i class="fas fa-clock"></i>
+            <div><strong>Hours</strong><p>Mon–Sat, 9AM – 6PM IST</p></div>
+        </div>
+
+        <!-- Social Links -->
+        <div class="social-links">
+            <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-btn"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="social-btn"><i class="fab fa-github"></i></a>
+        </div>
+    </div>
+</div>
+
+<!-- FAQ Section -->
+<div class="faq-section">
+    <h2 style="text-align:center; margin-bottom:2rem; font-size:1.8rem;">Frequently Asked Questions</h2>
+    <div class="faq-list">
+        <div class="faq-item" onclick="toggleFAQ(this)">
+            <div class="faq-question"><span>Is FitnessPro completely free?</span><i class="fas fa-chevron-down"></i></div>
+            <div class="faq-answer"><p>Yes! FitnessPro is 100% free to use. All exercises, plans, and tracking features are available at no cost.</p></div>
+        </div>
+        <div class="faq-item" onclick="toggleFAQ(this)">
+            <div class="faq-question"><span>Do I need any equipment?</span><i class="fas fa-chevron-down"></i></div>
+            <div class="faq-answer"><p>No equipment needed! All exercises are bodyweight-only and can be done at home with no gear.</p></div>
+        </div>
+        <div class="faq-item" onclick="toggleFAQ(this)">
+            <div class="faq-question"><span>How do I track my progress?</span><i class="fas fa-chevron-down"></i></div>
+            <div class="faq-answer"><p>Every completed workout is automatically saved. Visit the Progress page to see your history, streaks, and weekly charts.</p></div>
+        </div>
+        <div class="faq-item" onclick="toggleFAQ(this)">
+            <div class="faq-question"><span>Can I use this on my phone?</span><i class="fas fa-chevron-down"></i></div>
+            <div class="faq-answer"><p>Absolutely! FitnessPro is fully responsive and works great on all devices — desktop, tablet, and mobile.</p></div>
+        </div>
+        <div class="faq-item" onclick="toggleFAQ(this)">
+            <div class="faq-question"><span>How accurate is the BMI calculator?</span><i class="fas fa-chevron-down"></i></div>
+            <div class="faq-answer"><p>Our BMI calculator uses the standard WHO formula. While BMI is a useful screening tool, it doesn't account for muscle mass. Consult a health professional for detailed assessment.</p></div>
+        </div>
+    </div>
+</div>
+{% endblock %}

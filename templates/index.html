@@ -1,0 +1,181 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<!-- ═══ Dynamic Hero Section ═══ -->
+<section class="hero-dynamic">
+    <div class="hero-bg-elements">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-content">
+        <div class="hero-badge">No Equipment. No Excuses.</div>
+        <h1 class="hero-title">Elevate Your Fitness<br><span class="gradient-text">From Anywhere</span></h1>
+        <p class="hero-subtitle">Experience a premium, guided workout journey tailored to your goals. Build strength, burn fat, and track your progress in real-time.</p>
+        <div class="hero-cta-group">
+            <a href="/workouts" class="btn btn-primary btn-glow btn-lg">
+                <i class="fas fa-play"></i> Start Training
+            </a>
+            <a href="#how-it-works" class="btn btn-outline btn-lg">
+                Explore Features
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ═══ Live Stats Bar ═══ -->
+<section class="stats-float-container">
+    <div class="stats-float-bar">
+        <div class="stat-item">
+            <i class="fas fa-users" style="color: #38bdf8;"></i>
+            <div class="stat-number about-stat-number" data-target="10000">0</div>
+            <div class="stat-label">Active Users</div>
+        </div>
+        <div class="stat-item">
+            <i class="fas fa-fire-flame-curved" style="color: #f59e0b;"></i>
+            <div class="stat-number about-stat-number" data-target="500">0</div>
+            <div class="stat-label">Calories Burned (Avg)</div>
+        </div>
+        <div class="stat-item">
+            <i class="fas fa-dumbbell" style="color: #f43f5e;"></i>
+            <div class="stat-number about-stat-number" data-target="63">0</div>
+            <div class="stat-label">Guided Exercises</div>
+        </div>
+        <div class="stat-item">
+            <i class="fas fa-star" style="color: #facc15;"></i>
+            <div class="stat-number about-stat-number" data-target="5">0</div>
+            <div class="stat-label">Rating</div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══ Bento Box Features Grid ═══ -->
+<section class="bento-section">
+    <div class="section-header">
+        <h2>Everything You Need</h2>
+        <p>A complete ecosystem designed to keep you motivated and on track.</p>
+    </div>
+    <div class="bento-grid">
+        <!-- Feature 1: Large Box -->
+        <div class="bento-item bento-large" onclick="location.href='/workouts'">
+            <div class="bento-bg" style="background: linear-gradient(135deg, rgba(99,102,241,0.2), transparent);"></div>
+            <i class="fas fa-stopwatch bento-icon"></i>
+            <h3>Smart Circuit Timer</h3>
+            <p>Build custom workout queues and let our intelligent timer guide you through exercises and rest periods seamlessly. Visual rings and color-coded alerts keep you in the zone.</p>
+            <div class="bento-mockup mockup-timer">
+                <div class="mockup-ring"></div>
+                <span>45</span>
+            </div>
+        </div>
+
+        <!-- Feature 2: Medium Box -->
+        <div class="bento-item bento-medium" onclick="location.href='/progress'">
+            <div class="bento-bg" style="background: linear-gradient(135deg, rgba(244,63,94,0.2), transparent);"></div>
+            <i class="fas fa-chart-pie bento-icon"></i>
+            <h3>Detailed Analytics</h3>
+            <p>Track your consistency, total time, and weekly breakdown. Watch your streaks grow and stay motivated.</p>
+            <div class="bento-mockup mockup-chart">
+                <div class="bar" style="height: 40%"></div>
+                <div class="bar" style="height: 70%"></div>
+                <div class="bar" style="height: 100%"></div>
+                <div class="bar" style="height: 60%"></div>
+            </div>
+        </div>
+
+        <!-- Feature 3: Small Box -->
+        <div class="bento-item bento-small" onclick="location.href='/nutrition'">
+            <div class="bento-bg" style="background: linear-gradient(135deg, rgba(74,222,128,0.2), transparent);"></div>
+            <i class="fas fa-utensils bento-icon"></i>
+            <h3>Goal-Specific Diet</h3>
+            <p>Tailored macro splits and meal suggestions to complement your routine.</p>
+        </div>
+
+        <!-- Feature 4: Small Box -->
+        <div class="bento-item bento-small" onclick="location.href='/bmi'">
+            <div class="bento-bg" style="background: linear-gradient(135deg, rgba(56,189,248,0.2), transparent);"></div>
+            <i class="fas fa-calculator bento-icon"></i>
+            <h3>BMI Tracker</h3>
+            <p>Understand your body composition and receive actionable health tips.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ═══ How It Works (Zig-Zag) ═══ -->
+<section id="how-it-works" class="zigzag-section">
+    <div class="section-header">
+        <h2>How It Works</h2>
+        <p>Your journey to a healthier you in three simple steps.</p>
+    </div>
+
+    <!-- Step 1 -->
+    <div class="zigzag-row">
+        <div class="zigzag-text">
+            <div class="step-badge">Step 01</div>
+            <h3>Select Your Goal</h3>
+            <p>Whether you want to build muscle, lose weight, or improve general fitness, we have a curated list of exercises tailored specifically for you. Filter by difficulty to match your current fitness level.</p>
+        </div>
+        <div class="zigzag-visual">
+            <div class="glass-card">
+                <div class="mock-btn"><i class="fas fa-fire"></i> Weight Loss</div>
+                <div class="mock-btn"><i class="fas fa-dumbbell"></i> Muscle Gain</div>
+                <div class="mock-btn"><i class="fas fa-heartbeat"></i> General Fitness</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Step 2 -->
+    <div class="zigzag-row reverse">
+        <div class="zigzag-text">
+            <div class="step-badge">Step 02</div>
+            <h3>Build Your Circuit</h3>
+            <p>Browse through detailed exercise cards, complete with instructions and calorie estimates. Add them to your interactive workout queue. Once ready, hit start and our smart timer will guide you through the circuit, including rest periods.</p>
+        </div>
+        <div class="zigzag-visual">
+            <div class="glass-card queue-card-mock">
+                <div class="q-item"><span>1. Jumping Jacks</span> <i class="fas fa-check"></i></div>
+                <div class="q-item"><span>2. Push-ups</span> <i class="fas fa-check"></i></div>
+                <div class="q-item"><span>3. Plank</span> <i class="fas fa-check"></i></div>
+                <div class="q-btn">Start Circuit <i class="fas fa-play"></i></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Step 3 -->
+    <div class="zigzag-row">
+        <div class="zigzag-text">
+            <div class="step-badge">Step 03</div>
+            <h3>Track Your Results</h3>
+            <p>After completing a workout, view a comprehensive summary of your performance. Head over to the Progress dashboard to see your weekly charts, day streaks, and category breakdowns. Consistency is visualized!</p>
+        </div>
+        <div class="zigzag-visual">
+            <div class="glass-card stat-card-mock">
+                <div class="stat-top">
+                    <div>🔥 12 Day Streak</div>
+                    <div>⏱️ 450 Mins</div>
+                </div>
+                <div class="mock-chart-container">
+                    <div class="bar-mock" style="height: 50%"></div>
+                    <div class="bar-mock" style="height: 80%"></div>
+                    <div class="bar-mock" style="height: 100%"></div>
+                    <div class="bar-mock" style="height: 60%"></div>
+                    <div class="bar-mock" style="height: 90%"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══ Final CTA ═══ -->
+<section class="final-cta">
+    <div class="cta-content">
+        <h2>Ready to transform your life?</h2>
+        <p>Join thousands of others who are achieving their fitness goals from home.</p>
+        <a href="/workouts" class="btn btn-primary btn-glow btn-lg" style="margin-top: 1.5rem;">
+            <i class="fas fa-bolt"></i> Start Your First Workout
+        </a>
+    </div>
+    <div class="cta-bg-layer"></div>
+</section>
+
+{% endblock %}

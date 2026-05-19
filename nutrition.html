@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitnessPro — Nutrition & Diet</title>
+    <meta name="description" content="FitnessPro — Your ultimate companion for home workouts, fitness tracking, and healthy living.">
+    <link rel="stylesheet" href="static/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">FitnessPro</a>
+        <div class="nav-links" id="nav-links">
+            <a href="index.html" id="nav-home">Home</a>
+            <a href="workouts.html" id="nav-workouts">Workouts</a>
+            <a href="plans.html" id="nav-plans">Plans</a>
+            <a href="bmi.html" id="nav-bmi">BMI</a>
+            <a href="nutrition.html" id="nav-nutrition">Nutrition</a>
+            <a href="progress.html" id="nav-progress">Progress</a>
+            <a href="about.html" id="nav-about">About</a>
+            <a href="contact.html" id="nav-contact">Contact</a>
+        </div>
+        <div class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <main>
+        
+<div class="hero" style="padding: 4rem 5% 2rem;">
+    <h1>Nutrition & Diet Tips</h1>
+    <p>Fuel your body right. Choose a goal to see tailored meal suggestions.</p>
+</div>
+
+<!-- Goal Selector -->
+<div class="nutrition-goals">
+    <button class="nutrition-goal-btn active" onclick="showDiet('weightloss', this)">
+        <i class="fas fa-fire"></i> Weight Loss
+    </button>
+    <button class="nutrition-goal-btn" onclick="showDiet('musclegain', this)">
+        <i class="fas fa-dumbbell"></i> Muscle Gain
+    </button>
+    <button class="nutrition-goal-btn" onclick="showDiet('general', this)">
+        <i class="fas fa-heartbeat"></i> General Fitness
+    </button>
+</div>
+
+<!-- Diet Plans -->
+<div class="diet-plan" id="diet-weightloss">
+    <div class="macro-bar-container">
+        <h3 style="margin-bottom:1rem;">Daily Macros Target</h3>
+        <div class="macro-row"><span>Protein</span><div class="macro-bar"><div class="macro-fill protein" style="width:40%">40%</div></div></div>
+        <div class="macro-row"><span>Carbs</span><div class="macro-bar"><div class="macro-fill carbs" style="width:30%">30%</div></div></div>
+        <div class="macro-row"><span>Fats</span><div class="macro-bar"><div class="macro-fill fats" style="width:30%">30%</div></div></div>
+    </div>
+    <div class="meal-grid">
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-sun"></i></div><h3>Breakfast</h3><ul><li>Oatmeal with berries</li><li>Boiled eggs (2)</li><li>Green tea</li></ul></div>
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-cloud-sun"></i></div><h3>Lunch</h3><ul><li>Grilled chicken salad</li><li>Brown rice (small)</li><li>Lemon water</li></ul></div>
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-moon"></i></div><h3>Dinner</h3><ul><li>Baked fish with veggies</li><li>Quinoa</li><li>Herbal tea</li></ul></div>
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-apple-whole"></i></div><h3>Snacks</h3><ul><li>Greek yogurt</li><li>Mixed nuts (handful)</li><li>Cucumber slices</li></ul></div>
+    </div>
+</div>
+
+<div class="diet-plan" id="diet-musclegain" style="display:none;">
+    <div class="macro-bar-container">
+        <h3 style="margin-bottom:1rem;">Daily Macros Target</h3>
+        <div class="macro-row"><span>Protein</span><div class="macro-bar"><div class="macro-fill protein" style="width:45%">45%</div></div></div>
+        <div class="macro-row"><span>Carbs</span><div class="macro-bar"><div class="macro-fill carbs" style="width:35%">35%</div></div></div>
+        <div class="macro-row"><span>Fats</span><div class="macro-bar"><div class="macro-fill fats" style="width:20%">20%</div></div></div>
+    </div>
+    <div class="meal-grid">
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-sun"></i></div><h3>Breakfast</h3><ul><li>Egg whites (4) + whole egg</li><li>Whole wheat toast</li><li>Banana shake</li></ul></div>
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-cloud-sun"></i></div><h3>Lunch</h3><ul><li>Chicken breast (200g)</li><li>Brown rice + lentils</li><li>Mixed vegetables</li></ul></div>
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-moon"></i></div><h3>Dinner</h3><ul><li>Paneer / Tofu stir-fry</li><li>Sweet potato</li><li>Milk with turmeric</li></ul></div>
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-apple-whole"></i></div><h3>Snacks</h3><ul><li>Protein shake</li><li>Peanut butter toast</li><li>Boiled eggs (2)</li></ul></div>
+    </div>
+</div>
+
+<div class="diet-plan" id="diet-general" style="display:none;">
+    <div class="macro-bar-container">
+        <h3 style="margin-bottom:1rem;">Daily Macros Target</h3>
+        <div class="macro-row"><span>Protein</span><div class="macro-bar"><div class="macro-fill protein" style="width:30%">30%</div></div></div>
+        <div class="macro-row"><span>Carbs</span><div class="macro-bar"><div class="macro-fill carbs" style="width:40%">40%</div></div></div>
+        <div class="macro-row"><span>Fats</span><div class="macro-bar"><div class="macro-fill fats" style="width:30%">30%</div></div></div>
+    </div>
+    <div class="meal-grid">
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-sun"></i></div><h3>Breakfast</h3><ul><li>Muesli with milk</li><li>Fresh fruit</li><li>Herbal tea</li></ul></div>
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-cloud-sun"></i></div><h3>Lunch</h3><ul><li>Mixed grain roti</li><li>Dal + sabzi</li><li>Buttermilk</li></ul></div>
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-moon"></i></div><h3>Dinner</h3><ul><li>Vegetable soup</li><li>Grilled fish / paneer</li><li>Salad</li></ul></div>
+        <div class="meal-card"><div class="meal-icon"><i class="fas fa-apple-whole"></i></div><h3>Snacks</h3><ul><li>Trail mix</li><li>Fruit smoothie</li><li>Sprouts chaat</li></ul></div>
+    </div>
+</div>
+
+<!-- Hydration Section -->
+<div class="hydration-section">
+    <div class="hydration-card">
+        <i class="fas fa-glass-water" style="font-size:3rem; color:var(--secondary); margin-bottom:1rem;"></i>
+        <h2>Stay Hydrated</h2>
+        <p>Drink at least <strong>8 glasses (2 liters)</strong> of water daily. Hydration boosts metabolism, improves energy, and aids recovery.</p>
+        <div class="water-tracker">
+            <div class="water-glass" onclick="toggleGlass(this)"><i class="fas fa-glass-water"></i></div>
+            <div class="water-glass" onclick="toggleGlass(this)"><i class="fas fa-glass-water"></i></div>
+            <div class="water-glass" onclick="toggleGlass(this)"><i class="fas fa-glass-water"></i></div>
+            <div class="water-glass" onclick="toggleGlass(this)"><i class="fas fa-glass-water"></i></div>
+            <div class="water-glass" onclick="toggleGlass(this)"><i class="fas fa-glass-water"></i></div>
+            <div class="water-glass" onclick="toggleGlass(this)"><i class="fas fa-glass-water"></i></div>
+            <div class="water-glass" onclick="toggleGlass(this)"><i class="fas fa-glass-water"></i></div>
+            <div class="water-glass" onclick="toggleGlass(this)"><i class="fas fa-glass-water"></i></div>
+        </div>
+        <p id="water-count" style="margin-top:0.5rem; color:var(--text-muted);">0 / 8 glasses</p>
+    </div>
+</div>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>FitnessPro</h4>
+                <p>Your ultimate companion for home workouts and fitness tracking.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="workouts.html">Workouts</a>
+                <a href="plans.html">Plans</a>
+                <a href="bmi.html">BMI Calculator</a>
+                <a href="nutrition.html">Nutrition</a>
+                <a href="progress.html">Progress</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-section" id="help-desk">
+                <h4>Help Desk</h4>
+                <p><i class="fas fa-envelope"></i> support@fitnesspro.com</p>
+                <p><i class="fas fa-phone"></i> +1 (555) 000-1111</p>
+                <p><i class="fas fa-question-circle"></i> FAQ & Guide</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 FitnessPro. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Floating Help Button -->
+    <div class="help-float" onclick="toggleHelpModal()">
+        <i class="fas fa-headset"></i>
+    </div>
+
+    <!-- Help Modal -->
+    <div id="help-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-content help-card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+                <h3>Help Desk</h3>
+                <i class="fas fa-times" style="cursor: pointer;" onclick="toggleHelpModal()"></i>
+            </div>
+            <div class="help-search" style="margin-bottom: 1.5rem; position: relative;">
+                <input type="text" placeholder="Search for help..." style="width: 100%; padding: 0.8rem 1rem 0.8rem 2.5rem; border-radius: 12px; border: 1px solid var(--glass-border); background: var(--glass); color: white;">
+                <i class="fas fa-search" style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--text-muted);"></i>
+            </div>
+            <div class="help-options">
+                <div class="help-option" onclick="alert('Opening User Guide...')">
+                    <i class="fas fa-book"></i>
+                    <div>
+                        <strong>User Guide</strong>
+                        <p>Master all features of FitnessPro</p>
+                    </div>
+                </div>
+                <div class="help-option" onclick="alert('Redirecting to Support...')">
+                    <i class="fas fa-headset"></i>
+                    <div>
+                        <strong>Technical Support</strong>
+                        <p>Get help with technical issues</p>
+                    </div>
+                </div>
+                <div class="help-option" onclick="alert('Opening FAQ...')">
+                    <i class="fas fa-question-circle"></i>
+                    <div>
+                        <strong>FAQs</strong>
+                        <p>Frequently asked questions</p>
+                    </div>
+                </div>
+                <div class="help-option" onclick="alert('Starting Live Chat...')">
+                    <i class="fas fa-comments"></i>
+                    <div>
+                        <strong>Community Chat</strong>
+                        <p>Talk with other fitness pros</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="static/js/main.js"></script>
+</body>
+</html>

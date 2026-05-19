@@ -1,3 +1,5 @@
+const EXERCISES_DATABASE = [{'id': 1, 'name': 'Jumping Jacks', 'duration': 60, 'instructions': 'Jump with legs wide and hands overhead.', 'category': 'Weight Loss', 'difficulty': 'Beginner', 'calories_per_min': 8.0}, {'id': 2, 'name': 'Mountain Climbers', 'duration': 45, 'instructions': 'In a plank position, drive knees to chest rapidly.', 'category': 'Weight Loss', 'difficulty': 'Intermediate', 'calories_per_min': 10.0}, {'id': 3, 'name': 'Burpees', 'duration': 30, 'instructions': 'Drop to a push-up, jump back up, and leap.', 'category': 'Weight Loss', 'difficulty': 'Advanced', 'calories_per_min': 12.5}, {'id': 4, 'name': 'High Knees', 'duration': 45, 'instructions': 'Run in place, bringing knees as high as possible.', 'category': 'Weight Loss', 'difficulty': 'Beginner', 'calories_per_min': 8.5}, {'id': 5, 'name': 'Butt Kicks', 'duration': 45, 'instructions': 'Jog in place, kicking heels up to glutes.', 'category': 'Weight Loss', 'difficulty': 'Beginner', 'calories_per_min': 7.0}, {'id': 6, 'name': 'Jump Squats', 'duration': 45, 'instructions': 'Lower into a squat and jump explosively.', 'category': 'Weight Loss', 'difficulty': 'Intermediate', 'calories_per_min': 10.0}, {'id': 7, 'name': 'Plank Jacks', 'duration': 45, 'instructions': 'In a plank, jump feet out and in like jumping jacks.', 'category': 'Weight Loss', 'difficulty': 'Intermediate', 'calories_per_min': 9.0}, {'id': 8, 'name': 'Skater Jumps', 'duration': 45, 'instructions': 'Leap side to side, landing on one foot with a slight crouch.', 'category': 'Weight Loss', 'difficulty': 'Intermediate', 'calories_per_min': 9.5}, {'id': 9, 'name': 'Russian Twists', 'duration': 60, 'instructions': 'Sit with knees bent, feet off floor, twist torso side to side.', 'category': 'Weight Loss', 'difficulty': 'Beginner', 'calories_per_min': 6.0}, {'id': 10, 'name': 'Bicycle Crunches', 'duration': 60, 'instructions': 'Lie on back, alternate elbow to opposite knee.', 'category': 'Weight Loss', 'difficulty': 'Beginner', 'calories_per_min': 6.5}, {'id': 11, 'name': 'Flutter Kicks', 'duration': 45, 'instructions': 'Lie on back, alternate small up-down kicks with straight legs.', 'category': 'Weight Loss', 'difficulty': 'Intermediate', 'calories_per_min': 7.0}, {'id': 12, 'name': 'Leg Raises', 'duration': 60, 'instructions': 'Lie on back, lift legs to 90 degrees and lower slowly.', 'category': 'Weight Loss', 'difficulty': 'Intermediate', 'calories_per_min': 5.5}, {'id': 13, 'name': 'Shadow Boxing', 'duration': 60, 'instructions': 'Throw punches into the air while moving light on feet.', 'category': 'Weight Loss', 'difficulty': 'Beginner', 'calories_per_min': 8.0}, {'id': 14, 'name': 'Bear Crawls', 'duration': 45, 'instructions': 'Crawl on hands and feet, keeping hips low.', 'category': 'Weight Loss', 'difficulty': 'Intermediate', 'calories_per_min': 9.0}, {'id': 15, 'name': 'Crab Walk', 'duration': 45, 'instructions': 'Sit, hands behind you, lift hips, and walk on hands and feet.', 'category': 'Weight Loss', 'difficulty': 'Intermediate', 'calories_per_min': 7.5}, {'id': 16, 'name': 'Side Hops', 'duration': 45, 'instructions': 'Jump side to side over an imaginary line.', 'category': 'Weight Loss', 'difficulty': 'Beginner', 'calories_per_min': 7.0}, {'id': 17, 'name': 'Tuck Jumps', 'duration': 30, 'instructions': 'Jump and bring knees to chest.', 'category': 'Weight Loss', 'difficulty': 'Advanced', 'calories_per_min': 12.0}, {'id': 18, 'name': 'Power Skips', 'duration': 60, 'instructions': 'Skip high and explosively, driving knees up.', 'category': 'Weight Loss', 'difficulty': 'Intermediate', 'calories_per_min': 9.0}, {'id': 19, 'name': 'Seal Jacks', 'duration': 60, 'instructions': 'Like jumping jacks, but clap hands in front of chest.', 'category': 'Weight Loss', 'difficulty': 'Beginner', 'calories_per_min': 7.5}, {'id': 20, 'name': 'Cross Jacks', 'duration': 60, 'instructions': 'Like jumping jacks, but cross feet and arms in front.', 'category': 'Weight Loss', 'difficulty': 'Beginner', 'calories_per_min': 7.5}, {'id': 21, 'name': 'Fast Feet', 'duration': 30, 'instructions': 'Run in place with very short, fast steps.', 'category': 'Weight Loss', 'difficulty': 'Beginner', 'calories_per_min': 9.0}, {'id': 22, 'name': 'Push-ups', 'duration': 60, 'instructions': 'Keep body straight, lower and raise using arms.', 'category': 'Muscle Gain', 'difficulty': 'Beginner', 'calories_per_min': 7.0}, {'id': 23, 'name': 'Squats', 'duration': 60, 'instructions': 'Lower hips like sitting in a chair, keep back straight.', 'category': 'Muscle Gain', 'difficulty': 'Beginner', 'calories_per_min': 6.0}, {'id': 24, 'name': 'Plank', 'duration': 60, 'instructions': 'Hold a push-up position on elbows, core tight.', 'category': 'Muscle Gain', 'difficulty': 'Beginner', 'calories_per_min': 4.0}, {'id': 25, 'name': 'Lunges', 'duration': 60, 'instructions': 'Step forward and lower back knee toward the floor.', 'category': 'Muscle Gain', 'difficulty': 'Beginner', 'calories_per_min': 6.0}, {'id': 26, 'name': 'Diamond Push-ups', 'duration': 45, 'instructions': 'Push-ups with hands forming a diamond under chest.', 'category': 'Muscle Gain', 'difficulty': 'Advanced', 'calories_per_min': 8.0}, {'id': 27, 'name': 'Wide-arm Push-ups', 'duration': 45, 'instructions': 'Push-ups with hands wider than shoulders.', 'category': 'Muscle Gain', 'difficulty': 'Intermediate', 'calories_per_min': 7.5}, {'id': 28, 'name': 'Decline Push-ups', 'duration': 45, 'instructions': 'Push-ups with feet elevated on a chair or bench.', 'category': 'Muscle Gain', 'difficulty': 'Advanced', 'calories_per_min': 8.5}, {'id': 29, 'name': 'Incline Push-ups', 'duration': 45, 'instructions': 'Push-ups with hands on an elevated surface.', 'category': 'Muscle Gain', 'difficulty': 'Beginner', 'calories_per_min': 5.5}, {'id': 30, 'name': 'Bench Dips', 'duration': 45, 'instructions': 'Lower and lift body using a chair or bench behind you.', 'category': 'Muscle Gain', 'difficulty': 'Intermediate', 'calories_per_min': 6.5}, {'id': 31, 'name': 'Wall Sit', 'duration': 60, 'instructions': 'Lean against a wall in a sitting position, thighs parallel to floor.', 'category': 'Muscle Gain', 'difficulty': 'Intermediate', 'calories_per_min': 4.0}, {'id': 32, 'name': 'Glute Bridges', 'duration': 60, 'instructions': 'Lie on back, lift hips toward ceiling, squeeze glutes.', 'category': 'Muscle Gain', 'difficulty': 'Beginner', 'calories_per_min': 5.0}, {'id': 33, 'name': 'Superman', 'duration': 45, 'instructions': 'Lie face down, lift arms and legs off floor.', 'category': 'Muscle Gain', 'difficulty': 'Beginner', 'calories_per_min': 4.5}, {'id': 34, 'name': 'Pike Push-ups', 'duration': 45, 'instructions': 'Hips high in a V-shape, lower head toward floor.', 'category': 'Muscle Gain', 'difficulty': 'Advanced', 'calories_per_min': 8.0}, {'id': 35, 'name': 'Calf Raises', 'duration': 60, 'instructions': 'Stand and rise up on the balls of your feet.', 'category': 'Muscle Gain', 'difficulty': 'Beginner', 'calories_per_min': 4.0}, {'id': 36, 'name': 'Bulgarian Split Squats', 'duration': 45, 'instructions': 'One foot on a chair behind you, squat with other leg.', 'category': 'Muscle Gain', 'difficulty': 'Advanced', 'calories_per_min': 7.5}, {'id': 37, 'name': 'Side Plank Left', 'duration': 45, 'instructions': 'Hold plank on left elbow, body in a straight line.', 'category': 'Muscle Gain', 'difficulty': 'Intermediate', 'calories_per_min': 4.0}, {'id': 38, 'name': 'Side Plank Right', 'duration': 45, 'instructions': 'Hold plank on right elbow, body in a straight line.', 'category': 'Muscle Gain', 'difficulty': 'Intermediate', 'calories_per_min': 4.0}, {'id': 39, 'name': 'Hollow Body Hold', 'duration': 45, 'instructions': 'Lie on back, lift head/shoulders and legs slightly off floor.', 'category': 'Muscle Gain', 'difficulty': 'Intermediate', 'calories_per_min': 5.0}, {'id': 40, 'name': 'Bird Dog', 'duration': 60, 'instructions': 'On hands and knees, extend opposite arm and leg.', 'category': 'Muscle Gain', 'difficulty': 'Beginner', 'calories_per_min': 4.0}, {'id': 41, 'name': 'Archer Push-ups', 'duration': 30, 'instructions': 'Push-ups shifting weight to one arm at a time.', 'category': 'Muscle Gain', 'difficulty': 'Advanced', 'calories_per_min': 9.0}, {'id': 42, 'name': 'Walking Lunges', 'duration': 60, 'instructions': 'Step forward into a lunge and continue walking.', 'category': 'Muscle Gain', 'difficulty': 'Intermediate', 'calories_per_min': 6.5}, {'id': 43, 'name': 'Walking Lunges', 'duration': 60, 'instructions': 'Step forward and lower hips until both knees are bent at 90 degrees.', 'category': 'General Fitness', 'difficulty': 'Beginner', 'calories_per_min': 5.5}, {'id': 44, 'name': 'High Knees', 'duration': 45, 'instructions': 'Run in place, bringing knees as high as possible.', 'category': 'General Fitness', 'difficulty': 'Beginner', 'calories_per_min': 7.0}, {'id': 45, 'name': 'Bridge', 'duration': 60, 'instructions': 'Lie on back, knees bent, lift hips toward ceiling.', 'category': 'General Fitness', 'difficulty': 'Beginner', 'calories_per_min': 4.0}, {'id': 46, 'name': 'Cat-Cow Stretch', 'duration': 60, 'instructions': 'On hands and knees, alternate arching and rounding back.', 'category': 'General Fitness', 'difficulty': 'Beginner', 'calories_per_min': 2.5}, {'id': 47, 'name': "Child's Pose", 'duration': 60, 'instructions': 'Kneel and lean forward, resting forehead on floor.', 'category': 'General Fitness', 'difficulty': 'Beginner', 'calories_per_min': 2.0}, {'id': 48, 'name': 'Standing Side Stretch', 'duration': 60, 'instructions': 'Reach one arm over head and lean to the side.', 'category': 'General Fitness', 'difficulty': 'Beginner', 'calories_per_min': 2.5}, {'id': 49, 'name': 'Arm Circles', 'duration': 60, 'instructions': 'Extend arms and make small/large circles.', 'category': 'General Fitness', 'difficulty': 'Beginner', 'calories_per_min': 3.0}, {'id': 50, 'name': 'Neck Rolls', 'duration': 60, 'instructions': 'Slowly roll head in circles to release tension.', 'category': 'General Fitness', 'difficulty': 'Beginner', 'calories_per_min': 1.5}, {'id': 51, 'name': 'Shoulder Shrugs', 'duration': 60, 'instructions': 'Lift shoulders to ears and drop them.', 'category': 'General Fitness', 'difficulty': 'Beginner', 'calories_per_min': 2.0}, {'id': 52, 'name': 'Toe Touches', 'duration': 60, 'instructions': 'Bend forward from hips and reach for toes.', 'category': 'General Fitness', 'difficulty': 'Beginner', 'calories_per_min': 3.0}, {'id': 53, 'name': 'Side-to-Side Hops', 'duration': 60, 'instructions': 'Gentle hops from one foot to the other.', 'category': 'General Fitness', 'difficulty': 'Intermediate', 'calories_per_min': 6.0}, {'id': 54, 'name': 'Marches in Place', 'duration': 60, 'instructions': 'Lift knees high while walking in one spot.', 'category': 'General Fitness', 'difficulty': 'Beginner', 'calories_per_min': 4.0}, {'id': 55, 'name': 'Wall Push-ups', 'duration': 60, 'instructions': 'Stand facing wall, push away and back.', 'category': 'General Fitness', 'difficulty': 'Beginner', 'calories_per_min': 3.5}, {'id': 56, 'name': 'Seated Forward Fold', 'duration': 60, 'instructions': 'Sit with legs straight, reach for feet.', 'category': 'General Fitness', 'difficulty': 'Beginner', 'calories_per_min': 2.0}, {'id': 57, 'name': 'Hip Circles', 'duration': 60, 'instructions': 'Hands on hips, rotate hips in large circles.', 'category': 'General Fitness', 'difficulty': 'Beginner', 'calories_per_min': 2.5}, {'id': 58, 'name': 'Ankle Circles', 'duration': 60, 'instructions': 'Rotate each ankle in both directions.', 'category': 'General Fitness', 'difficulty': 'Beginner', 'calories_per_min': 1.5}, {'id': 59, 'name': 'Wrist Rolls', 'duration': 60, 'instructions': 'Clasp hands and rotate wrists.', 'category': 'General Fitness', 'difficulty': 'Beginner', 'calories_per_min': 1.0}, {'id': 60, 'name': 'Torso Twists', 'duration': 60, 'instructions': 'Stand with feet apart, twist upper body side to side.', 'category': 'General Fitness', 'difficulty': 'Beginner', 'calories_per_min': 3.5}, {'id': 61, 'name': 'Knee to Chest Stretch', 'duration': 60, 'instructions': 'Pull one knee to chest while lying or standing.', 'category': 'General Fitness', 'difficulty': 'Beginner', 'calories_per_min': 2.5}, {'id': 62, 'name': 'Butterfly Stretch', 'duration': 60, 'instructions': 'Sit with soles of feet together, knees out to sides.', 'category': 'General Fitness', 'difficulty': 'Beginner', 'calories_per_min': 2.0}, {'id': 63, 'name': 'Cobra Stretch', 'duration': 60, 'instructions': 'Lie face down, push upper body up with hands.', 'category': 'General Fitness', 'difficulty': 'Beginner', 'calories_per_min': 2.5}];
+
 // ═══ Global State ═══
 let currentTimer = null;
 let timeLeft = 0;
@@ -38,19 +40,24 @@ document.addEventListener('DOMContentLoaded', () => {
     highlightNavLink();
     const params = new URLSearchParams(window.location.search);
     const goal = params.get('goal');
-    if (goal && window.location.pathname === '/workouts') {
+    if (goal && (window.location.pathname.endsWith('/workouts') || window.location.pathname.endsWith('/workouts.html'))) {
         loadExercises(goal);
     }
-    if (window.location.pathname === '/progress') {
+    if (window.location.pathname.endsWith('/progress') || window.location.pathname.endsWith('/progress.html')) {
         loadHistory();
     }
 });
 
 function highlightNavLink() {
     const path = window.location.pathname;
-    if (path === '/') document.getElementById('nav-home')?.classList.add('active');
-    if (path === '/workouts') document.getElementById('nav-workouts')?.classList.add('active');
-    if (path === '/progress') document.getElementById('nav-progress')?.classList.add('active');
+    if (path.endsWith('/') || path.endsWith('/index.html')) document.getElementById('nav-home')?.classList.add('active');
+    if (path.endsWith('/workouts') || path.endsWith('/workouts.html')) document.getElementById('nav-workouts')?.classList.add('active');
+    if (path.endsWith('/progress') || path.endsWith('/progress.html')) document.getElementById('nav-progress')?.classList.add('active');
+    if (path.endsWith('/plans') || path.endsWith('/plans.html')) document.getElementById('nav-plans')?.classList.add('active');
+    if (path.endsWith('/bmi') || path.endsWith('/bmi.html')) document.getElementById('nav-bmi')?.classList.add('active');
+    if (path.endsWith('/nutrition') || path.endsWith('/nutrition.html')) document.getElementById('nav-nutrition')?.classList.add('active');
+    if (path.endsWith('/about') || path.endsWith('/about.html')) document.getElementById('nav-about')?.classList.add('active');
+    if (path.endsWith('/contact') || path.endsWith('/contact.html')) document.getElementById('nav-contact')?.classList.add('active');
 }
 
 // ═══ Exercise Loading ═══
@@ -72,8 +79,8 @@ async function loadExercises(category) {
     container.innerHTML = '<p style="grid-column: 1/-1; text-align: center;">Fetching exercises...</p>';
 
     try {
-        const response = await fetch(`/api/exercises/${category}`);
-        allExercises = await response.json();
+        // Fetch from local static DB
+        allExercises = EXERCISES_DATABASE.filter(ex => ex.category === category);
         renderExercises(allExercises);
     } catch (err) {
         container.innerHTML = '<p>Error loading exercises. Please try again.</p>';
@@ -361,11 +368,14 @@ async function completeWorkout() {
         }, 800);
     } else {
         try {
-            await fetch('/api/history', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ name: exerciseData.name, duration: exerciseData.duration, category: exerciseData.category })
+            let history = JSON.parse(localStorage.getItem('workout_history') || '[]');
+            history.unshift({
+                exercise_name: exerciseData.name,
+                duration_completed: exerciseData.duration,
+                category: exerciseData.category,
+                timestamp: new Date().toISOString()
             });
+            localStorage.setItem('workout_history', JSON.stringify(history));
         } catch (err) { console.error('Save failed', err); }
 
         setTimeout(() => {
@@ -431,15 +441,16 @@ function extendRest() {
 async function finishCircuit() {
     // Save all at once
     try {
-        await fetch('/api/history/batch', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-                exercises: circuitResults.map(e => ({
-                    name: e.name, duration: e.duration, category: e.category
-                }))
-            })
+        let history = JSON.parse(localStorage.getItem('workout_history') || '[]');
+        circuitResults.forEach(ex => {
+            history.unshift({
+                exercise_name: ex.name,
+                duration_completed: ex.duration,
+                category: ex.category,
+                timestamp: new Date().toISOString()
+            });
         });
+        localStorage.setItem('workout_history', JSON.stringify(history));
     } catch (err) { console.error('Batch save failed', err); }
 
     showSummary(circuitResults);
@@ -480,15 +491,28 @@ async function loadHistory() {
     if (!container) return;
 
     try {
-        const response = await fetch('/api/history/list');
-        const history = await response.json();
+        let history = JSON.parse(localStorage.getItem('workout_history') || '[]');
+        const formattedHistory = history.map(h => {
+            let dateObj = new Date(h.timestamp);
+            let dateStr = dateObj.getFullYear() + '-' + 
+                         String(dateObj.getMonth() + 1).padStart(2, '0') + '-' + 
+                         String(dateObj.getDate()).padStart(2, '0') + ' ' + 
+                         String(dateObj.getHours()).padStart(2, '0') + ':' + 
+                         String(dateObj.getMinutes()).padStart(2, '0');
+            return {
+                exercise_name: h.exercise_name,
+                duration: h.duration_completed,
+                timestamp: dateStr,
+                category: h.category
+            };
+        });
 
-        if (history.length === 0) {
+        if (formattedHistory.length === 0) {
             container.innerHTML = '<p style="text-align: center; color: var(--text-muted);">No workouts recorded yet. Start today!</p>';
             return;
         }
 
-        container.innerHTML = history.map(h => `
+        container.innerHTML = formattedHistory.map(h => `
             <div class="history-item" style="display: flex; align-items: center;">
                 <div style="flex-grow: 1;">
                     <h4 style="margin-bottom: 0.2rem;">${h.exercise_name}</h4>
@@ -631,10 +655,10 @@ function toggleGlass(glassEl) {
 
 // ═══ Progress Tracking & Charts Logic ═══
 document.addEventListener('DOMContentLoaded', () => {
-    if (window.location.pathname === '/progress') {
+    if (window.location.pathname.endsWith('/progress') || window.location.pathname.endsWith('/progress.html')) {
         loadStats();
     }
-    if (window.location.pathname === '/about' || window.location.pathname === '/') {
+    if (window.location.pathname.endsWith('/about') || window.location.pathname.endsWith('/about.html') || window.location.pathname.endsWith('/') || window.location.pathname.endsWith('/index.html')) {
         initAboutAnimations();
     }
 });
@@ -731,7 +755,7 @@ async function clearHistory() {
     if (!confirm("Are you sure you want to clear all workout history? This cannot be undone.")) return;
 
     try {
-        await fetch('/api/history/clear', { method: 'POST' });
+        localStorage.removeItem('workout_history');
         loadStats();
         loadHistory();
     } catch (err) {
@@ -836,51 +860,28 @@ function submitContact(event) {
     btn.disabled = true;
     btn.innerHTML = '<i class="fas fa-circle-notch fa-spin"></i> Sending...';
 
-    // POST to backend API
-    fetch('/api/contact', {
-        method: 'POST',
-        headers: {
-            'Content-Type': 'application/json'
-        },
-        body: JSON.stringify({ name, email, subject, message })
-    })
-    .then(res => {
-        if (!res.ok) throw new Error('Network response was not ok');
-        return res.json();
-    })
-    .then(data => {
-        // Clear inputs
+    // Mock client-side contact submission
+    setTimeout(() => {
+        try {
+            let contacts = JSON.parse(localStorage.getItem('contact_messages') || '[]');
+            contacts.push({ name, email, subject, message, timestamp: new Date().toISOString() });
+            localStorage.setItem('contact_messages', JSON.stringify(contacts));
+        } catch (e) {}
+
         form.reset();
         btn.disabled = false;
         btn.innerHTML = originalText;
 
-        // Display success banner
         status.innerHTML = `
             <div class="contact-success-banner">
                 <i class="fas fa-check-circle"></i>
                 <div>
                     <h4>Message Sent!</h4>
-                    <p>${data.message || 'Thank you for reaching out. We will get back to you within 24 hours.'}</p>
+                    <p>Thank you for reaching out. We will get back to you within 24 hours.</p>
                 </div>
             </div>
         `;
-    })
-    .catch(err => {
-        console.error(err);
-        btn.disabled = false;
-        btn.innerHTML = originalText;
-
-        // Display failure banner
-        status.innerHTML = `
-            <div class="contact-success-banner" style="background: rgba(244,63,94,0.15); border-color: rgba(244,63,94,0.25);">
-                <i class="fas fa-exclamation-circle" style="color: #f43f5e;"></i>
-                <div>
-                    <h4>Submission Failed</h4>
-                    <p>There was an error sending your message. Please check your connection and try again.</p>
-                </div>
-            </div>
-        `;
-    });
+    }, 800);
 }
 
 function toggleFAQ(element) {

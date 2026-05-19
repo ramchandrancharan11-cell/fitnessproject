@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitnessPro — Workout Plans</title>
+    <meta name="description" content="FitnessPro — Your ultimate companion for home workouts, fitness tracking, and healthy living.">
+    <link rel="stylesheet" href="static/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">FitnessPro</a>
+        <div class="nav-links" id="nav-links">
+            <a href="index.html" id="nav-home">Home</a>
+            <a href="workouts.html" id="nav-workouts">Workouts</a>
+            <a href="plans.html" id="nav-plans">Plans</a>
+            <a href="bmi.html" id="nav-bmi">BMI</a>
+            <a href="nutrition.html" id="nav-nutrition">Nutrition</a>
+            <a href="progress.html" id="nav-progress">Progress</a>
+            <a href="about.html" id="nav-about">About</a>
+            <a href="contact.html" id="nav-contact">Contact</a>
+        </div>
+        <div class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <main>
+        
+<div class="hero" style="padding: 4rem 5% 2rem;">
+    <h1>Workout Plans</h1>
+    <p>Structured 7-day routines to match your fitness goals.</p>
+</div>
+
+<!-- Difficulty Selector -->
+<div class="plan-filters">
+    <button class="plan-filter-btn active" onclick="filterPlans('beginner', this)">
+        <i class="fas fa-seedling"></i> Beginner
+    </button>
+    <button class="plan-filter-btn" onclick="filterPlans('intermediate', this)">
+        <i class="fas fa-fire"></i> Intermediate
+    </button>
+    <button class="plan-filter-btn" onclick="filterPlans('advanced', this)">
+        <i class="fas fa-bolt"></i> Advanced
+    </button>
+</div>
+
+<!-- Plans Container -->
+<div class="plans-grid" id="plans-container">
+    <!-- Weight Loss Plan -->
+    <div class="plan-card" data-level="beginner">
+        <div class="plan-header">
+            <div class="plan-badge beginner-badge">Beginner</div>
+            <i class="fas fa-fire" style="font-size:2rem; color:var(--accent);"></i>
+        </div>
+        <h3>Weight Loss — Week 1</h3>
+        <p style="color:var(--text-muted); margin-bottom:1.5rem;">Ease into fat burning with low-impact cardio.</p>
+        <div class="plan-days">
+            <div class="plan-day"><span class="day-label">Mon</span><span>Jumping Jacks + High Knees</span><span class="day-dur">15 min</span></div>
+            <div class="plan-day"><span class="day-label">Tue</span><span>Burpees + Mountain Climbers</span><span class="day-dur">12 min</span></div>
+            <div class="plan-day"><span class="day-label">Wed</span><span>Rest Day 🧘</span><span class="day-dur">—</span></div>
+            <div class="plan-day"><span class="day-label">Thu</span><span>Flutter Kicks + Bicycle Crunches</span><span class="day-dur">15 min</span></div>
+            <div class="plan-day"><span class="day-label">Fri</span><span>Shadow Boxing + Side Hops</span><span class="day-dur">15 min</span></div>
+            <div class="plan-day"><span class="day-label">Sat</span><span>Jump Squats + Skater Jumps</span><span class="day-dur">12 min</span></div>
+            <div class="plan-day"><span class="day-label">Sun</span><span>Rest Day 🧘</span><span class="day-dur">—</span></div>
+        </div>
+        <a href="/workouts?goal=Weight Loss" class="btn btn-primary" style="width:100%; margin-top:1.5rem; text-align:center;">Start This Plan</a>
+    </div>
+
+    <!-- Muscle Gain Plan -->
+    <div class="plan-card" data-level="beginner">
+        <div class="plan-header">
+            <div class="plan-badge beginner-badge">Beginner</div>
+            <i class="fas fa-dumbbell" style="font-size:2rem; color:var(--primary);"></i>
+        </div>
+        <h3>Muscle Gain — Week 1</h3>
+        <p style="color:var(--text-muted); margin-bottom:1.5rem;">Foundation strength with bodyweight exercises.</p>
+        <div class="plan-days">
+            <div class="plan-day"><span class="day-label">Mon</span><span>Push-ups + Plank</span><span class="day-dur">15 min</span></div>
+            <div class="plan-day"><span class="day-label">Tue</span><span>Squats + Lunges</span><span class="day-dur">15 min</span></div>
+            <div class="plan-day"><span class="day-label">Wed</span><span>Rest Day 🧘</span><span class="day-dur">—</span></div>
+            <div class="plan-day"><span class="day-label">Thu</span><span>Diamond Push-ups + Bench Dips</span><span class="day-dur">12 min</span></div>
+            <div class="plan-day"><span class="day-label">Fri</span><span>Wall Sit + Glute Bridges</span><span class="day-dur">15 min</span></div>
+            <div class="plan-day"><span class="day-label">Sat</span><span>Superman + Bird Dog</span><span class="day-dur">12 min</span></div>
+            <div class="plan-day"><span class="day-label">Sun</span><span>Rest Day 🧘</span><span class="day-dur">—</span></div>
+        </div>
+        <a href="/workouts?goal=Muscle Gain" class="btn btn-primary" style="width:100%; margin-top:1.5rem; text-align:center;">Start This Plan</a>
+    </div>
+
+    <!-- General Fitness Plan -->
+    <div class="plan-card" data-level="beginner">
+        <div class="plan-header">
+            <div class="plan-badge beginner-badge">Beginner</div>
+            <i class="fas fa-heartbeat" style="font-size:2rem; color:var(--secondary);"></i>
+        </div>
+        <h3>General Fitness — Week 1</h3>
+        <p style="color:var(--text-muted); margin-bottom:1.5rem;">Balance and flexibility for everyday wellness.</p>
+        <div class="plan-days">
+            <div class="plan-day"><span class="day-label">Mon</span><span>Cat-Cow + Bridge</span><span class="day-dur">15 min</span></div>
+            <div class="plan-day"><span class="day-label">Tue</span><span>Arm Circles + Torso Twists</span><span class="day-dur">12 min</span></div>
+            <div class="plan-day"><span class="day-label">Wed</span><span>Rest Day 🧘</span><span class="day-dur">—</span></div>
+            <div class="plan-day"><span class="day-label">Thu</span><span>Toe Touches + Hip Circles</span><span class="day-dur">15 min</span></div>
+            <div class="plan-day"><span class="day-label">Fri</span><span>Wall Push-ups + Marches</span><span class="day-dur">15 min</span></div>
+            <div class="plan-day"><span class="day-label">Sat</span><span>Butterfly + Cobra Stretch</span><span class="day-dur">12 min</span></div>
+            <div class="plan-day"><span class="day-label">Sun</span><span>Rest Day 🧘</span><span class="day-dur">—</span></div>
+        </div>
+        <a href="/workouts?goal=General Fitness" class="btn btn-primary" style="width:100%; margin-top:1.5rem; text-align:center;">Start This Plan</a>
+    </div>
+
+    <!-- Intermediate Plans -->
+    <div class="plan-card" data-level="intermediate" style="display:none;">
+        <div class="plan-header">
+            <div class="plan-badge inter-badge">Intermediate</div>
+            <i class="fas fa-fire" style="font-size:2rem; color:var(--accent);"></i>
+        </div>
+        <h3>Fat Burner — Intense</h3>
+        <p style="color:var(--text-muted); margin-bottom:1.5rem;">Higher intensity with compound movements.</p>
+        <div class="plan-days">
+            <div class="plan-day"><span class="day-label">Mon</span><span>Burpees + Tuck Jumps + High Knees</span><span class="day-dur">20 min</span></div>
+            <div class="plan-day"><span class="day-label">Tue</span><span>Mountain Climbers + Plank Jacks</span><span class="day-dur">18 min</span></div>
+            <div class="plan-day"><span class="day-label">Wed</span><span>Active Recovery: Yoga</span><span class="day-dur">15 min</span></div>
+            <div class="plan-day"><span class="day-label">Thu</span><span>Russian Twists + Flutter Kicks + Leg Raises</span><span class="day-dur">20 min</span></div>
+            <div class="plan-day"><span class="day-label">Fri</span><span>Shadow Boxing + Power Skips</span><span class="day-dur">20 min</span></div>
+            <div class="plan-day"><span class="day-label">Sat</span><span>Full Body Circuit</span><span class="day-dur">25 min</span></div>
+            <div class="plan-day"><span class="day-label">Sun</span><span>Rest Day 🧘</span><span class="day-dur">—</span></div>
+        </div>
+        <a href="/workouts?goal=Weight Loss" class="btn btn-primary" style="width:100%; margin-top:1.5rem; text-align:center;">Start This Plan</a>
+    </div>
+
+    <div class="plan-card" data-level="intermediate" style="display:none;">
+        <div class="plan-header">
+            <div class="plan-badge inter-badge">Intermediate</div>
+            <i class="fas fa-dumbbell" style="font-size:2rem; color:var(--primary);"></i>
+        </div>
+        <h3>Strength Builder</h3>
+        <p style="color:var(--text-muted); margin-bottom:1.5rem;">Progressive overload with bodyweight mastery.</p>
+        <div class="plan-days">
+            <div class="plan-day"><span class="day-label">Mon</span><span>Decline Push-ups + Pike Push-ups</span><span class="day-dur">20 min</span></div>
+            <div class="plan-day"><span class="day-label">Tue</span><span>Bulgarian Splits + Walking Lunges</span><span class="day-dur">20 min</span></div>
+            <div class="plan-day"><span class="day-label">Wed</span><span>Active Recovery: Stretching</span><span class="day-dur">15 min</span></div>
+            <div class="plan-day"><span class="day-label">Thu</span><span>Archer Push-ups + Bench Dips</span><span class="day-dur">18 min</span></div>
+            <div class="plan-day"><span class="day-label">Fri</span><span>Side Planks + Hollow Body Hold</span><span class="day-dur">18 min</span></div>
+            <div class="plan-day"><span class="day-label">Sat</span><span>Full Body Strength</span><span class="day-dur">25 min</span></div>
+            <div class="plan-day"><span class="day-label">Sun</span><span>Rest Day 🧘</span><span class="day-dur">—</span></div>
+        </div>
+        <a href="/workouts?goal=Muscle Gain" class="btn btn-primary" style="width:100%; margin-top:1.5rem; text-align:center;">Start This Plan</a>
+    </div>
+
+    <!-- Advanced Plan -->
+    <div class="plan-card" data-level="advanced" style="display:none;">
+        <div class="plan-header">
+            <div class="plan-badge adv-badge">Advanced</div>
+            <i class="fas fa-bolt" style="font-size:2rem; color:#fbbf24;"></i>
+        </div>
+        <h3>Beast Mode — Full Body</h3>
+        <p style="color:var(--text-muted); margin-bottom:1.5rem;">Maximum intensity. 6-day split for serious athletes.</p>
+        <div class="plan-days">
+            <div class="plan-day"><span class="day-label">Mon</span><span>Upper Push: All Push-up Variants</span><span class="day-dur">30 min</span></div>
+            <div class="plan-day"><span class="day-label">Tue</span><span>Lower: Squats + Lunges + Calf Raises</span><span class="day-dur">30 min</span></div>
+            <div class="plan-day"><span class="day-label">Wed</span><span>Core: Planks + Crunches + Leg Raises</span><span class="day-dur">25 min</span></div>
+            <div class="plan-day"><span class="day-label">Thu</span><span>HIIT: Burpees + Tuck Jumps + Fast Feet</span><span class="day-dur">25 min</span></div>
+            <div class="plan-day"><span class="day-label">Fri</span><span>Full Body Circuit</span><span class="day-dur">35 min</span></div>
+            <div class="plan-day"><span class="day-label">Sat</span><span>Active Recovery: Yoga + Stretching</span><span class="day-dur">20 min</span></div>
+            <div class="plan-day"><span class="day-label">Sun</span><span>Rest Day 🧘</span><span class="day-dur">—</span></div>
+        </div>
+        <a href="/workouts?goal=Muscle Gain" class="btn btn-primary" style="width:100%; margin-top:1.5rem; text-align:center;">Start This Plan</a>
+    </div>
+</div>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>FitnessPro</h4>
+                <p>Your ultimate companion for home workouts and fitness tracking.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="workouts.html">Workouts</a>
+                <a href="plans.html">Plans</a>
+                <a href="bmi.html">BMI Calculator</a>
+                <a href="nutrition.html">Nutrition</a>
+                <a href="progress.html">Progress</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-section" id="help-desk">
+                <h4>Help Desk</h4>
+                <p><i class="fas fa-envelope"></i> support@fitnesspro.com</p>
+                <p><i class="fas fa-phone"></i> +1 (555) 000-1111</p>
+                <p><i class="fas fa-question-circle"></i> FAQ & Guide</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 FitnessPro. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Floating Help Button -->
+    <div class="help-float" onclick="toggleHelpModal()">
+        <i class="fas fa-headset"></i>
+    </div>
+
+    <!-- Help Modal -->
+    <div id="help-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-content help-card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+                <h3>Help Desk</h3>
+                <i class="fas fa-times" style="cursor: pointer;" onclick="toggleHelpModal()"></i>
+            </div>
+            <div class="help-search" style="margin-bottom: 1.5rem; position: relative;">
+                <input type="text" placeholder="Search for help..." style="width: 100%; padding: 0.8rem 1rem 0.8rem 2.5rem; border-radius: 12px; border: 1px solid var(--glass-border); background: var(--glass); color: white;">
+                <i class="fas fa-search" style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--text-muted);"></i>
+            </div>
+            <div class="help-options">
+                <div class="help-option" onclick="alert('Opening User Guide...')">
+                    <i class="fas fa-book"></i>
+                    <div>
+                        <strong>User Guide</strong>
+                        <p>Master all features of FitnessPro</p>
+                    </div>
+                </div>
+                <div class="help-option" onclick="alert('Redirecting to Support...')">
+                    <i class="fas fa-headset"></i>
+                    <div>
+                        <strong>Technical Support</strong>
+                        <p>Get help with technical issues</p>
+                    </div>
+                </div>
+                <div class="help-option" onclick="alert('Opening FAQ...')">
+                    <i class="fas fa-question-circle"></i>
+                    <div>
+                        <strong>FAQs</strong>
+                        <p>Frequently asked questions</p>
+                    </div>
+                </div>
+                <div class="help-option" onclick="alert('Starting Live Chat...')">
+                    <i class="fas fa-comments"></i>
+                    <div>
+                        <strong>Community Chat</strong>
+                        <p>Talk with other fitness pros</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="static/js/main.js"></script>
+</body>
+</html>

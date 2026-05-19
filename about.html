@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitnessPro — About Us</title>
+    <meta name="description" content="FitnessPro — Your ultimate companion for home workouts, fitness tracking, and healthy living.">
+    <link rel="stylesheet" href="static/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">FitnessPro</a>
+        <div class="nav-links" id="nav-links">
+            <a href="index.html" id="nav-home">Home</a>
+            <a href="workouts.html" id="nav-workouts">Workouts</a>
+            <a href="plans.html" id="nav-plans">Plans</a>
+            <a href="bmi.html" id="nav-bmi">BMI</a>
+            <a href="nutrition.html" id="nav-nutrition">Nutrition</a>
+            <a href="progress.html" id="nav-progress">Progress</a>
+            <a href="about.html" id="nav-about">About</a>
+            <a href="contact.html" id="nav-contact">Contact</a>
+        </div>
+        <div class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <main>
+        
+<div class="hero" style="padding: 4rem 5% 2rem;">
+    <h1>About FitnessPro</h1>
+    <p>Our mission is to make fitness accessible to everyone, everywhere.</p>
+</div>
+
+<!-- Mission -->
+<div class="about-mission">
+    <div class="mission-card">
+        <i class="fas fa-bullseye"></i>
+        <h3>Our Mission</h3>
+        <p>To empower individuals to achieve their fitness goals from the comfort of their homes, with zero equipment and zero cost. We believe that health is a right, not a privilege.</p>
+    </div>
+    <div class="mission-card">
+        <i class="fas fa-eye"></i>
+        <h3>Our Vision</h3>
+        <p>To become the most trusted home workout platform, helping millions build sustainable fitness habits through guided exercises and smart progress tracking.</p>
+    </div>
+    <div class="mission-card">
+        <i class="fas fa-heart"></i>
+        <h3>Our Values</h3>
+        <p>Consistency over perfection. Community over competition. Progress over results. We celebrate every rep, every step, and every effort you make.</p>
+    </div>
+</div>
+
+<!-- Animated Stats -->
+<div class="about-stats">
+    <div class="about-stat">
+        <div class="about-stat-number" data-target="63">0</div>
+        <div class="about-stat-label">Exercises</div>
+    </div>
+    <div class="about-stat">
+        <div class="about-stat-number" data-target="3">0</div>
+        <div class="about-stat-label">Categories</div>
+    </div>
+    <div class="about-stat">
+        <div class="about-stat-number" data-target="6">0</div>
+        <div class="about-stat-label">Workout Plans</div>
+    </div>
+    <div class="about-stat">
+        <div class="about-stat-number" data-target="100">0</div>
+        <div class="about-stat-label">% Free</div>
+    </div>
+</div>
+
+<!-- Features -->
+<div class="about-features">
+    <h2 style="text-align:center; margin-bottom:2rem; font-size:1.8rem;">App Features</h2>
+    <div class="features-grid">
+        <div class="feature-card">
+            <i class="fas fa-stopwatch"></i>
+            <h3>Exercise Timer</h3>
+            <p>Built-in timer for each exercise with start, pause, and skip controls.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-chart-line"></i>
+            <h3>Progress Tracking</h3>
+            <p>Track every workout with detailed history and weekly activity charts.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-calculator"></i>
+            <h3>BMI Calculator</h3>
+            <p>Check your Body Mass Index with personalized health recommendations.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-utensils"></i>
+            <h3>Diet Plans</h3>
+            <p>Goal-specific nutrition guides with meal plans and macro targets.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-calendar-alt"></i>
+            <h3>Weekly Plans</h3>
+            <p>Structured 7-day routines at beginner, intermediate, and advanced levels.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-mobile-alt"></i>
+            <h3>Responsive Design</h3>
+            <p>Works beautifully on desktop, tablet, and mobile devices.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Tech Stack -->
+<div class="tech-stack-section">
+    <h2 style="text-align:center; margin-bottom:2rem; font-size:1.8rem;">Technology Stack</h2>
+    <div class="tech-grid">
+        <div class="tech-card"><i class="fab fa-python"></i><span>Python</span></div>
+        <div class="tech-card"><i class="fas fa-pepper-hot"></i><span>Flask</span></div>
+        <div class="tech-card"><i class="fas fa-database"></i><span>SQLite</span></div>
+        <div class="tech-card"><i class="fab fa-html5"></i><span>HTML5</span></div>
+        <div class="tech-card"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+        <div class="tech-card"><i class="fab fa-js"></i><span>JavaScript</span></div>
+    </div>
+</div>
+
+<!-- Developer -->
+<div class="developer-section">
+    <h2 style="text-align:center; margin-bottom:2rem; font-size:1.8rem;">Developer</h2>
+    <div class="developer-card">
+        <div class="dev-avatar"><i class="fas fa-user-graduate"></i></div>
+        <h3>BCA Final Year Project</h3>
+        <p style="color:var(--text-muted);">Built with passion as a comprehensive fitness application showcasing full-stack web development skills.</p>
+        <div class="dev-tags">
+            <span class="dev-tag">Full-Stack</span>
+            <span class="dev-tag">Web App</span>
+            <span class="dev-tag">Database</span>
+            <span class="dev-tag">REST API</span>
+        </div>
+    </div>
+</div>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>FitnessPro</h4>
+                <p>Your ultimate companion for home workouts and fitness tracking.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="workouts.html">Workouts</a>
+                <a href="plans.html">Plans</a>
+                <a href="bmi.html">BMI Calculator</a>
+                <a href="nutrition.html">Nutrition</a>
+                <a href="progress.html">Progress</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-section" id="help-desk">
+                <h4>Help Desk</h4>
+                <p><i class="fas fa-envelope"></i> support@fitnesspro.com</p>
+                <p><i class="fas fa-phone"></i> +1 (555) 000-1111</p>
+                <p><i class="fas fa-question-circle"></i> FAQ & Guide</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 FitnessPro. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Floating Help Button -->
+    <div class="help-float" onclick="toggleHelpModal()">
+        <i class="fas fa-headset"></i>
+    </div>
+
+    <!-- Help Modal -->
+    <div id="help-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-content help-card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+                <h3>Help Desk</h3>
+                <i class="fas fa-times" style="cursor: pointer;" onclick="toggleHelpModal()"></i>
+            </div>
+            <div class="help-search" style="margin-bottom: 1.5rem; position: relative;">
+                <input type="text" placeholder="Search for help..." style="width: 100%; padding: 0.8rem 1rem 0.8rem 2.5rem; border-radius: 12px; border: 1px solid var(--glass-border); background: var(--glass); color: white;">
+                <i class="fas fa-search" style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--text-muted);"></i>
+            </div>
+            <div class="help-options">
+                <div class="help-option" onclick="alert('Opening User Guide...')">
+                    <i class="fas fa-book"></i>
+                    <div>
+                        <strong>User Guide</strong>
+                        <p>Master all features of FitnessPro</p>
+                    </div>
+                </div>
+                <div class="help-option" onclick="alert('Redirecting to Support...')">
+                    <i class="fas fa-headset"></i>
+                    <div>
+                        <strong>Technical Support</strong>
+                        <p>Get help with technical issues</p>
+                    </div>
+                </div>
+                <div class="help-option" onclick="alert('Opening FAQ...')">
+                    <i class="fas fa-question-circle"></i>
+                    <div>
+                        <strong>FAQs</strong>
+                        <p>Frequently asked questions</p>
+                    </div>
+                </div>
+                <div class="help-option" onclick="alert('Starting Live Chat...')">
+                    <i class="fas fa-comments"></i>
+                    <div>
+                        <strong>Community Chat</strong>
+                        <p>Talk with other fitness pros</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="static/js/main.js"></script>
+</body>
+</html>
